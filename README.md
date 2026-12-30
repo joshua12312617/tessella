@@ -7,6 +7,10 @@ Draw a motif once and see how translations, reflections and rotations turn it in
 [![JavaScript](https://img.shields.io/badge/javascript-ES6%2B-blue)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[![Tessella showing the Moroccan Star preset tiled in a three-by-three preview with p4m symmetry](docs/pattern-studio.png)](https://joshua12312617.github.io/tessella/)
+
+*To match the preview, click **Presets** until **Moroccan Star** appears. Set **Tile size** to 220 and uncheck **Show fundamental domain**. Each click picks a preset at random.*
+
 ## Make your first pattern
 
 1. Select **Spiral** and choose **p1**. Each tile contains one copy of the motif.
